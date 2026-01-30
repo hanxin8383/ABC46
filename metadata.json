@@ -1,0 +1,7 @@
+{
+  "name": "ZenVocab",
+  "description": "A relaxed, daily English vocabulary learning app with a focus on mastery.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
